@@ -1,0 +1,17 @@
+Date,Description,Amount,Type
+2026-01-28,Salary from Company,50000,Credit
+2026-01-28,Paid to SWIGGY for food order,350,Debit
+2026-01-28,ZOMATO - Food delivery,280,Debit
+2026-01-29,Amazon Shopping,1499,Debit
+2026-01-29,RAPIDO ride payment,75,Debit
+2026-01-29,UBER cab ride,245,Debit
+2026-01-30,ZEPTO grocery order,520,Debit
+2026-01-30,BLINKIT groceries,380,Debit
+2026-01-30,Received from RAHUL friend,1000,Credit
+2026-01-31,NETFLIX subscription,649,Debit
+2026-01-31,SPOTIFY music,119,Debit
+2026-02-01,MYNTRA shopping,1899,Debit
+2026-02-01,FLIPKART electronics,2499,Debit
+2026-02-02,RENT payment to owner,15000,Debit
+2026-02-03,ZERODHA investment,5000,Debit
+2026-02-03,From MOM family support,2000,Credit

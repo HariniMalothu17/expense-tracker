@@ -1,0 +1,26 @@
+# Data files (personal)
+phonepe.csv
+phonepe_backup.csv
+user_mappings.json
+
+# Uploaded files (personal bank statements)
+uploads/
+
+# Generated PDFs
+sample_bank_statement.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+*.numbers
+
+# IDE
+.vscode/
+.idea/
